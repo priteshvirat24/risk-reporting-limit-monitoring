@@ -1,0 +1,22 @@
+as_of_date,desk,portfolio,risk_type,exposure_amount,currency
+2026-11-23,Equities,Global Macro,Market,1250000,USD
+2026-11-23,Credit,IG Credit,Credit,1450000,USD
+2026-11-23,Treasury,Core Liquidity,Liquidity,780000,USD
+2026-11-24,Equities,Global Macro,Market,1390000,USD
+2026-11-24,Credit,IG Credit,Credit,1510000,USD
+2026-11-24,Treasury,Core Liquidity,Liquidity,820000,USD
+2026-11-25,Equities,Global Macro,Market,1520000,USD
+2026-11-25,Credit,IG Credit,Credit,1620000,USD
+2026-11-25,Treasury,Core Liquidity,Liquidity,840000,USD
+2026-11-26,Equities,Global Macro,Market,1610000,USD
+2026-11-26,Credit,IG Credit,Credit,1810000,USD
+2026-11-26,Treasury,Core Liquidity,Liquidity,920000,USD
+2026-11-27,Equities,Global Macro,Market,1680000,USD
+2026-11-27,Credit,IG Credit,Credit,1740000,USD
+2026-11-27,Treasury,Core Liquidity,Liquidity,1020000,USD
+2026-11-30,Equities,Global Macro,Market,1450000,USD
+2026-11-30,Credit,IG Credit,Credit,1680000,USD
+2026-11-30,Treasury,Core Liquidity,Liquidity,950000,USD
+2026-12-01,Equities,Global Macro,Market,1710000,USD
+2026-12-01,Credit,IG Credit,Credit,1860000,USD
+2026-12-01,Treasury,Core Liquidity,Liquidity,980000,USD
