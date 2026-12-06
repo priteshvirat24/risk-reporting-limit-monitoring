@@ -45,4 +45,4 @@ IF [exposure] / [limit_usd_m] >= [Warning Level] THEN "WARNING" ELSE "OK" END
 - [ ] Drivers sum to the portfolio total for the selected mark
 - [ ] First-day DoD shows blank, not 0; clearing a selection shows all data
 
-Publish: **File → Save to Tableau Public**, then add the link to the main README.
+Published version: [https://public.tableau.com/app/profile/pritesh.virat/viz/RiskLimitMonitoringDashboard/RiskLimitMonitoring](https://public.tableau.com/app/profile/pritesh.virat/viz/RiskLimitMonitoringDashboard/RiskLimitMonitoring). Built with Tableau Public web authoring from `daily_report` and `drivers` related on `as_of` + `portfolio`; the heat-map is the filter source and the trend ignores actions so it always shows the full period.

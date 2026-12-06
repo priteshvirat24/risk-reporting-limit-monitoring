@@ -3,7 +3,7 @@
 ![tests](https://github.com/priteshvirat24/risk-reporting-limit-monitoring/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![sql](https://img.shields.io/badge/SQL-SQLite-lightgrey)
-![tableau](https://img.shields.io/badge/BI-Tableau-orange)
+[![tableau](https://img.shields.io/badge/Tableau%20Public-live%20dashboard-orange)](https://public.tableau.com/app/profile/pritesh.virat/viz/RiskLimitMonitoringDashboard/RiskLimitMonitoring)
 
 An automated **Python + SQL** pipeline that turns position-level exposures into a daily and weekly **limit-monitoring report**: it validates the feed, aggregates exposure to the level of each approved limit, flags warnings and breaches, logs every exception with an **escalation level**, tests that the report ties back to source, and produces **Tableau-ready outputs**, a dashboard preview and plain-English commentary.
 
@@ -122,7 +122,7 @@ sqlite3 outputs/risk_reporting.db < sql/stakeholder_queries.sql   # optional ad-
 
 The dashboard has four linked sheets: **Exposure Trend** (line, limit as dashed reference line), **Utilisation Today** (bar, 80% and 100% reference lines), **Status Heat-map** (highlight table) and **Drivers** (bar by asset class). A filter action from the trend and heat-map to Drivers gives one-click drill-down. Step-by-step build and calculated fields: [`tableau/README.md`](tableau/README.md).
 
-**Live dashboard:** _add your Tableau Public link here after publishing._
+**Live dashboard:** [Risk Limit Monitoring Dashboard on Tableau Public](https://public.tableau.com/app/profile/pritesh.virat/viz/RiskLimitMonitoringDashboard/RiskLimitMonitoring). Click a heat-map cell to drill into that portfolio-day's drivers.
 
 ## Project structure
 
