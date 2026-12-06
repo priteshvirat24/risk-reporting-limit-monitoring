@@ -1,4 +1,4 @@
-risk_type,limit_amount,owner,escalation_contact
-Market,1500000,Market Risk,market-risk@example.com
-Credit,1800000,Credit Risk,credit-risk@example.com
-Liquidity,1000000,Treasury Risk,treasury-risk@example.com
+portfolio,limit_usd_m,warn_pct,risk_owner
+Alpha,110.0,0.8,Desk Head - Alpha
+Beta,120.0,0.8,Desk Head - Beta
+Gamma,90.0,0.8,Desk Head - Gamma

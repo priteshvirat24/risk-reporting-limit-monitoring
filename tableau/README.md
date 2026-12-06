@@ -1,12 +1,48 @@
-# Tableau dashboard guide
+# Building the Tableau dashboard
 
-1. Run the pipeline and connect Tableau to `outputs/tableau_dashboard.csv` (or `outputs/risk_reporting.db`).
-2. Set `as_of_date` to Date and `breach_flag` to a whole number.
-3. Build KPI cards for latest exposure, max utilization, and active breaches.
-4. Add a daily line chart (date vs exposure, color by risk type), utilization bars by risk type with a 100% reference line, and a detail table for warning/high/critical rows.
-5. Add filters for date, risk type, and currency. Use `day_change` for day-on-day movement.
+Tool: **Tableau Public** (free) or Tableau Desktop. Run `python -m risk_dashboard` first so `outputs/` is current.
 
-Calculated fields:
+## 1. Connect
+1. Start page → **Connect → To a File → Text file** → `outputs/daily_report.csv`.
+2. On the Data Source page check the type icons: `as_of` = Date, `exposure`, `limit_usd_m`, `utilisation`, `dod_change` = Number, `portfolio`, `status` = String.
+3. **Data → New Data Source → Text file** → `outputs/drivers.csv`. Keep it a separate source; joining it to the daily report would repeat each portfolio total once per asset class (fan-out).
 
-- `Utilization %`: `SUM([exposure_amount]) / MAX([limit_amount])`
-- `Breach Status`: `IF [utilization] > 1 THEN "Breach" ELSEIF [utilization] >= 0.9 THEN "Near limit" ELSE "Within limit" END`
+## 2. Sheets
+| Sheet | Build | Check |
+|---|---|---|
+| **Exposure Trend** | `as_of` → Columns (right-click → continuous **Day**), `exposure` → Rows, `portfolio` → Color, Marks = Line. Add `limit_usd_m` as a dual axis (synchronised, dashed) for the limit lines. Tooltip: status, dod_change. | Alpha 16 Jan = 123.61 |
+| **Utilisation Today** | `portfolio` → Rows, `AVG(utilisation)` → Columns, `status` → Color, filter `as_of` to the latest date (`[as_of] = {MAX([as_of])}` = True). Analytics → Reference lines at 0.8 and 1.0. | Alpha 112.4% red |
+| **Status Heat-map** | `portfolio` → Rows, `as_of` → Columns (discrete Day), Marks = Square, `status` → Color (OK green, WARNING amber, BREACH red), `utilisation` → Label. | Alpha red from 13 Jan |
+| **Drivers** | drivers source: `asset_class` → Rows, `exposure_usd_m` → Columns (bar), `dod_change` → Label, `portfolio` and `as_of` → Filters. | Alpha 16 Jan: 65.97 + 38.24 + 19.40 = 123.61 |
+
+## 3. Dashboard and drill-down
+1. **New Dashboard**, size Automatic; drag the four sheets in (trend top-left, utilisation top-right, heat-map bottom-left, drivers bottom-right). Add a Text object with the title and as-of date.
+2. **Dashboard → Actions → Add Action → Filter**: source = Exposure Trend + Status Heat-map, run on **Select**, target = Drivers, clearing = **Show all values**, Selected fields: `portfolio → portfolio`, `as_of → as_of`.
+3. Optional hierarchy in the drivers source: drag `asset_class` onto `portfolio` in the Data pane → ⊞ on the pill expands Portfolio → Asset Class.
+
+## 4. Calculated fields
+```
+// Status cross-check (must agree with the SQL status on every row)
+IF ISNULL([limit_usd_m]) THEN "NO LIMIT"
+ELSEIF [exposure] > [limit_usd_m] THEN "BREACH"
+ELSEIF [exposure] / [limit_usd_m] >= [warn_pct] THEN "WARNING"
+ELSE "OK" END
+
+// Excess over limit
+MAX([exposure] - [limit_usd_m], 0)
+
+// Latest day only
+[as_of] = {MAX([as_of])}
+
+// What-if warning level (create a parameter "Warning Level", 0.70-0.95)
+IF [exposure] / [limit_usd_m] >= [Warning Level] THEN "WARNING" ELSE "OK" END
+```
+
+## 5. Release checklist
+- [ ] 16 Jan totals match the CSV: Alpha 123.61, Beta 98.10, Gamma 82.34
+- [ ] 4 BREACH portfolio-days, all Alpha (13–16 Jan)
+- [ ] Tableau status calc agrees with SQL status on all 30 rows
+- [ ] Drivers sum to the portfolio total for the selected mark
+- [ ] First-day DoD shows blank, not 0; clearing a selection shows all data
+
+Publish: **File → Save to Tableau Public**, then add the link to the main README.

@@ -1,0 +1,7 @@
+week,portfolio,week_end_date,week_end_exposure,peak_utilisation,breach_days,warning_days
+2026-W02,Alpha,2026-01-09,106.52,0.9684,0,5
+2026-W02,Beta,2026-01-09,100.3,0.8976,0,5
+2026-W02,Gamma,2026-01-09,71.53,0.7948,0,0
+2026-W03,Alpha,2026-01-16,123.61,1.1237,4,1
+2026-W03,Beta,2026-01-16,98.1,0.8338,0,5
+2026-W03,Gamma,2026-01-16,82.34,0.9149,0,5

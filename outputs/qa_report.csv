@@ -1,0 +1,15 @@
+stage,check,result,detail
+raw feed,Validity: as_of is a valid date,PASS,0 unparseable date(s)
+raw feed,Completeness: no missing exposures,FAIL,1 null value(s)
+raw feed,Validity: exposure >= 0,PASS,0 negative value(s)
+raw feed,Uniqueness: one row per date/portfolio/asset class,FAIL,4 row(s) share a key
+raw feed,Completeness: full business-day grid present,FAIL,"expected 90 rows, received 92"
+raw feed,Consistency: every portfolio has an approved limit,PASS,missing limits: none
+raw feed,Validity: limits are positive numbers,PASS,0 invalid limit(s)
+after remediation,Validity: as_of is a valid date,PASS,0 unparseable date(s)
+after remediation,Completeness: no missing exposures,PASS,0 null value(s)
+after remediation,Validity: exposure >= 0,PASS,0 negative value(s)
+after remediation,Uniqueness: one row per date/portfolio/asset class,PASS,0 row(s) share a key
+after remediation,Completeness: full business-day grid present,PASS,"expected 90 rows, received 90"
+after remediation,Consistency: every portfolio has an approved limit,PASS,missing limits: none
+after remediation,Validity: limits are positive numbers,PASS,0 invalid limit(s)

@@ -1,0 +1,26 @@
+exception_id,as_of,portfolio,status,breach_type,breach_age,exposure,limit_usd_m,utilisation,excess_usd_m,escalation_level,risk_owner,state,maker,checker
+EXC-20260105-ALPHA,2026-01-05,Alpha,WARNING,,0,90.01,110.0,0.8183,0.0,"L1: analyst monitors, desk informed",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260105-BETA,2026-01-05,Beta,WARNING,,0,107.71,120.0,0.8976,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260106-ALPHA,2026-01-06,Alpha,WARNING,,0,92.67,110.0,0.8425,0.0,"L1: analyst monitors, desk informed",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260106-BETA,2026-01-06,Beta,WARNING,,0,107.52,120.0,0.896,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260107-ALPHA,2026-01-07,Alpha,WARNING,,0,98.92,110.0,0.8993,0.0,"L1: analyst monitors, desk informed",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260107-BETA,2026-01-07,Beta,WARNING,,0,103.28,120.0,0.8607,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260108-ALPHA,2026-01-08,Alpha,WARNING,,0,105.01,110.0,0.9546,0.0,"L1: analyst monitors, desk informed",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260108-BETA,2026-01-08,Beta,WARNING,,0,101.08,120.0,0.8423,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260109-ALPHA,2026-01-09,Alpha,WARNING,,0,106.52,110.0,0.9684,0.0,"L1: analyst monitors, desk informed",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260109-BETA,2026-01-09,Beta,WARNING,,0,100.3,120.0,0.8358,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260112-ALPHA,2026-01-12,Alpha,WARNING,,0,107.3,110.0,0.9755,0.0,"L1: analyst monitors, desk informed",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260112-BETA,2026-01-12,Beta,WARNING,,0,100.06,120.0,0.8338,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260112-GAMMA,2026-01-12,Gamma,WARNING,,0,75.49,90.0,0.8388,0.0,"L1: analyst monitors, desk informed",Desk Head - Gamma,OPEN,risk_analyst,risk_manager
+EXC-20260113-ALPHA,2026-01-13,Alpha,BREACH,NEW,1,112.33,110.0,1.0212,2.33,"L2: desk head + market risk manager, same day",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260113-BETA,2026-01-13,Beta,WARNING,,0,99.53,120.0,0.8294,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260113-GAMMA,2026-01-13,Gamma,WARNING,,0,75.6,90.0,0.84,0.0,"L1: analyst monitors, desk informed",Desk Head - Gamma,OPEN,risk_analyst,risk_manager
+EXC-20260114-ALPHA,2026-01-14,Alpha,BREACH,ONGOING,2,115.04,110.0,1.0458,5.04,"L2: desk head + market risk manager, same day",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260114-BETA,2026-01-14,Beta,WARNING,,0,99.48,120.0,0.829,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260114-GAMMA,2026-01-14,Gamma,WARNING,,0,76.85,90.0,0.8539,0.0,"L1: analyst monitors, desk informed",Desk Head - Gamma,OPEN,risk_analyst,risk_manager
+EXC-20260115-ALPHA,2026-01-15,Alpha,BREACH,ONGOING,3,120.38,110.0,1.0944,10.38,"L3: head of market risk, immediate",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260115-BETA,2026-01-15,Beta,WARNING,,0,97.17,120.0,0.8097,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260115-GAMMA,2026-01-15,Gamma,WARNING,,0,80.81,90.0,0.8979,0.0,"L1: analyst monitors, desk informed",Desk Head - Gamma,OPEN,risk_analyst,risk_manager
+EXC-20260116-ALPHA,2026-01-16,Alpha,BREACH,ONGOING,4,123.61,110.0,1.1237,13.61,"L3: head of market risk, immediate",Desk Head - Alpha,OPEN,risk_analyst,risk_manager
+EXC-20260116-BETA,2026-01-16,Beta,WARNING,,0,98.1,120.0,0.8175,0.0,"L1: analyst monitors, desk informed",Desk Head - Beta,OPEN,risk_analyst,risk_manager
+EXC-20260116-GAMMA,2026-01-16,Gamma,WARNING,,0,82.34,90.0,0.9149,0.0,"L1: analyst monitors, desk informed",Desk Head - Gamma,OPEN,risk_analyst,risk_manager
